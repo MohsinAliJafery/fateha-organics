@@ -1,0 +1,16 @@
+{
+  "name": "simply-organic-soap-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simply Organic Soap - Frontend static site",
+  "scripts": {
+    "serve": "npx http-server . -p 8080",
+    "build": "echo 'No build process needed for static site'"
+  },
+  "keywords": ["frontend", "static", "html", "css", "javascript"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

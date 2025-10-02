@@ -1,18 +1,16 @@
 {
-  "name": "simply-organic-soap-demo",
+  "name": "simply-organic-soap-project",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
-  "description": "Static demo site with Express backend for products, events, and more",
+  "description": "Simply Organic Soap - Full-stack e-commerce project",
   "scripts": {
-    "dev": "node server.js",
-    "start": "NODE_ENV=production node server.js"
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "backend": "cd backend && npm run dev",
+    "install-backend": "cd backend && npm install",
+    "setup": "npm run install-backend"
   },
-  "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "morgan": "^1.10.0",
-    "uuid": "^9.0.1"
-  }
+  "keywords": ["ecommerce", "soap", "organic", "express", "nodejs"],
+  "author": "",
+  "license": "ISC"
 }
-
